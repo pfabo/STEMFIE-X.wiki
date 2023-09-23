@@ -14,6 +14,14 @@ brace_arc(r, angle, h, holes);
 brace_plate(size, h, holes);
 ```
 
+## holes.scad
+```
+hole(depth, center);
+hole_grid(size, l);
+hole_list(list, l);    
+hole_slot(length);
+```
+
 ## common.scad
 
 BU Transformations
