@@ -71,3 +71,22 @@ forX(dx, N);       forY(dy, N);           forZ(dz, N);
 forXY(dx, N, dy, M);
 ```
 
+## primitives.scad
+
+2D primitives
+```
+Sq(x = 10, y = undef, center = true);
+Ci(r = 10, d=undef);
+CiH(r = 10, w = 0, d=undef);
+CiS(r = 10, w1 = 0, w2 = 90, d=undef);
+
+```
+3D primitives
+```
+Cy(r = undef, h = 1, C = true, r1 = undef, r2=undef, d=undef, d1=undef, d2=undef);
+Cu(x = 10, y = undef, z = undef, C = true);
+CuR(x = 10, y = undef, z = undef, r = 0, C = true);
+CyR(r = 10, h=10, r_=1, d = undef, r1=undef, r2=undef, d1 = undef, d2 = undef, C=false); 
+```
+
+
