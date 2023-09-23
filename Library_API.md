@@ -38,31 +38,28 @@ M(x, y, z);
 Mx();              My();              Mz(); 
 RK(x, y, z)
 RKx(x);            RKy(y);            RKz(z); 
-
-module MK(x=0, y=0, z=0) {children(); mirror( is_list(x)? x : [x, y, z]) children();} 
-module MKx() MK([1, 0, 0]) children(); 
-module MKy() MK([0, 1, 0]) children(); 
-module MKz() MK([0, 0, 1]) children(); 
-
-module S(x=1, y=undef, z=undef){ scale(x[0]==undef?[x, y?y:x, z?z:y?1:x]:x) children();}
-module Sx(x=1){scale([x, 1, 1]) children();}
-module Sy(y=1){scale([1, y, 1]) children();}
-module Sz(z=1){scale([1, 1, z]) children();}
-
-module Skew(x=0, y=0, z=0, a=0, b=0, c=0)
-  multmatrix([[1, a, x], [b, 1, y], [z, c, 1]]) children(); 
-module skew(x=0, y=0, z=0, a=0, b=0, c=0) 
-  Skew(x, y, z, a, b, c) children();
-module SkX(x=0) Skew(x=x) children();
-module SkY(y=0) Skew(y=y) children();
-module SkZ(z=0) Skew(z=z) children();
-module SkewX(x=0) Skew(x=x) children();
-module SkewY(y=0) Skew(y=y) children();
-module SkewZ(z=0) Skew(z=z) children();
-
-module LiEx(h=1, tw = 0, sl = 20, sc = 1, C=true) linear_extrude(height=h, twist = tw, slices = sl, scale = sc, center=C) children();
+MK(x, y, z);
+MKx();             MKy();             MKz(); 
+S(x, y, z);
+Sx(x);             Sy(y);             Sz(z);
+Skew(x, y, z, a, b, c)
+SkX(x);            SkY(y);            SkZ(z); 
+SkewX(x);          SkewY(y);          SkewZ(z);
+LiEx(h, tw, sl, sc, C);
 ```
+Booleans operations
 
+```
+D();
+U();
+I();
+```
+Operations with cycles
 
-
+```
+rotN(r, N, offs, M);
+forN(r, N, offs, M);
+forX(dx, N);       forY(dy, N);           forZ(dz, N);
+forXY(dx, N, dy, M);
+```
 
