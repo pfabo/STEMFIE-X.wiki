@@ -16,6 +16,12 @@ beam_block([2,2,2]);              // beam_block - module (function) from library
 ```
 * **Save** program in your **\work** directory
 * Press F5
+* If your installation is correct, you should see the basic STEMFIE-X block in the program viewer
+
+ <img src="/pfabo/STEMFIE-X/blob/main/doc-sk/img/test.png" width="500" >
+
+* Enjoy the beauty of parametric engineering with STEMFIE-X !
+
 
 
 
