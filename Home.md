@@ -2,7 +2,7 @@ Welcome to the STEMFIE-X wiki!
 
 # <font color='teal'> <b> STEMFIE-X </b></font>
 
-<img src="./doc-sk/img/banner_02.png" width="800">
+<img src="/doc-sk/img/banner_02.png" width="800">
 
 ## An open source platform for creative people
 
