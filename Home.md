@@ -1,6 +1,6 @@
 # <b> Welcome to the STEMFIE-X wiki! </b>
 
-## Installation
+## [Installation](Installation)
 ## Library API
 ## Sample projects
 
