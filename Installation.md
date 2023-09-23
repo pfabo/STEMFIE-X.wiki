@@ -1,4 +1,4 @@
-# Installation
+# Installation of the programming environment and library
 
 1. Download and install openSCAD - [link](https://openscad.org/downloads.html), Linux users place executable AppImage in your working directory
 2. Download STEMFIE-X library from github - directory **\lib** and place in your working directory
