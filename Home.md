@@ -2,7 +2,7 @@ Welcome to the STEMFIE-X wiki!
 
 # <font color='teal'> <b> STEMFIE-X </b></font>
 
-![](https://github.com/pfabo/STEMFIE-X/blob/main/doc-sk/img/banner_02.png)
+![wewe](https://github.com/pfabo/STEMFIE-X/blob/main/doc-sk/img/banner_02.png)
 
 <img src="/doc-sk/img/banner_02.png" width="800">
 
