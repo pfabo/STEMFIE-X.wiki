@@ -1,17 +1,11 @@
-Welcome to the STEMFIE-X wiki!
+# <b> Welcome to the STEMFIE-X wiki! </b>
 
-# <font color='teal'> <b> STEMFIE-X </b></font>
+## Installation
+## Library API
+## Sample projects
 
-![wewe](https://github.com/pfabo/STEMFIE-X/blob/main/doc-sk/img/banner_02.png)
+<img src="/pfabo/STEMFIE-X/blob/main/doc-sk/img/banner_02.png" width="800" >
 
-<img src="/doc-sk/img/banner_02.png" width="800">
-
-## An open source platform for creative people
-
-<!-- Image(filename='./img/img_demo.png', width=800) -->
-<img src="./img/img_demo.png" width="600">
-
-###  <font color='Chocolate'> Construction kit <b> STEMFIE-X </b> </font>
 
 
 
