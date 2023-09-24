@@ -22,7 +22,11 @@ beam_block([2,2,2]);              // beam_block - module (function) from library
 
 * Enjoy the beauty of parametric engineering with STEMFIE-X !
 
+### 3D Print
 
+* Pres F6 - final rendering
+* Export your design as **stl** file
+* Proceed as usual when printing another stl file (slicer, gcode generator ...)   
 
 
 
