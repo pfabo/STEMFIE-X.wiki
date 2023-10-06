@@ -20,7 +20,7 @@ beam_block([2,2,2]);              // beam_block - module (function) from library
 
 ### 3D Print
 
-* In openSCAD pres F6 - final rendering
+* Press F6 - final rendering
 * Export your design as **stl** file
 * Proceed as usual when printing another stl file (slicer, gcode generator ...)   
 
