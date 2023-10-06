@@ -13,7 +13,7 @@ beam_block([2,2,2]);              // beam_block - module (function) from library
 ```
 * **Save** program 
 * Press F5
-* If your installation is correct, you should see the basic STEMFIE-X block in the program viewer
+* You should see the basic STEMFIE-X block in the openScad viewer
 
  <img src="/pfabo/STEMFIE-X/blob/main/doc-sk/img/test.png" width="500" >
 
