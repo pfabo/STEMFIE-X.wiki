@@ -11,7 +11,7 @@
 include <../lib/stemfie-x.scad>   // check path to STEMFIE-X library
 beam_block([2,2,2]);              // beam_block - module (function) from library 
 ```
-* **Save** program in your **\work** directory
+* **Save** program 
 * Press F5
 * If your installation is correct, you should see the basic STEMFIE-X block in the program viewer
 
