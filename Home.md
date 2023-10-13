@@ -1,8 +1,7 @@
-# <b> Welcome to the STEMFIE-X wiki! </b>
+# <b> STEMFIE-X Wiki </b>
 
 ## [Installation](/pfabo/STEMFIE-X/wiki/Installation)
-## [Library API](/pfabo/STEMFIE-X/wiki/Library_API)
-## Sample projects
+
 
 
 
